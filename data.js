@@ -4,8 +4,8 @@ window.CHAINMO_DATA = {
       "id": "opening-set-01",
       "title": "Ours · Set 01",
       "prompt": "",
-      "src": "assets/videos/typography-v1/hero/chainmo-set-01-preview.mp4",
-      "poster": "assets/videos/typography-v1/hero/chainmo-set-01-preview.webp",
+      "src": "assets/videos/typography-v1/hero/chainmo-set-01-preview.mp4?v=hero-layout-v1",
+      "poster": "assets/videos/typography-v1/hero/chainmo-set-01-preview.webp?v=hero-layout-v1",
       "aspectRatio": "1536 / 864",
       "draft": true
     },
@@ -13,8 +13,8 @@ window.CHAINMO_DATA = {
       "id": "opening-set-02",
       "title": "Ours · Set 02",
       "prompt": "",
-      "src": "assets/videos/typography-v1/hero/chainmo-set-02-preview.mp4?v=new-cases-v1",
-      "poster": "assets/videos/typography-v1/hero/chainmo-set-02-preview.webp?v=new-cases-v1",
+      "src": "assets/videos/typography-v1/hero/chainmo-set-02-preview.mp4?v=hero-layout-v1",
+      "poster": "assets/videos/typography-v1/hero/chainmo-set-02-preview.webp?v=hero-layout-v1",
       "aspectRatio": "1536 / 864",
       "draft": true
     },
@@ -22,8 +22,8 @@ window.CHAINMO_DATA = {
       "id": "opening-set-03",
       "title": "Ours · Set 03",
       "prompt": "",
-      "src": "assets/videos/typography-v1/hero/chainmo-set-03-preview.mp4",
-      "poster": "assets/videos/typography-v1/hero/chainmo-set-03-preview.webp",
+      "src": "assets/videos/typography-v1/hero/chainmo-set-03-preview.mp4?v=hero-layout-v1",
+      "poster": "assets/videos/typography-v1/hero/chainmo-set-03-preview.webp?v=hero-layout-v1",
       "aspectRatio": "1536 / 864",
       "draft": true
     },
@@ -31,8 +31,8 @@ window.CHAINMO_DATA = {
       "id": "opening-set-04",
       "title": "Ours · Set 04",
       "prompt": "",
-      "src": "assets/videos/typography-v1/hero/chainmo-set-04-preview.mp4",
-      "poster": "assets/videos/typography-v1/hero/chainmo-set-04-preview.webp",
+      "src": "assets/videos/typography-v1/hero/chainmo-set-04-preview.mp4?v=hero-layout-v1",
+      "poster": "assets/videos/typography-v1/hero/chainmo-set-04-preview.webp?v=hero-layout-v1",
       "aspectRatio": "1536 / 864",
       "draft": true
     }
