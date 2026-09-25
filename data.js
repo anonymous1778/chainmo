@@ -22,8 +22,8 @@ window.CHAINMO_DATA = {
       "id": "opening-set-03",
       "title": "Ours · Set 03",
       "prompt": "",
-      "src": "assets/videos/typography-v1/hero/chainmo-set-03-preview.mp4?v=hero-layout-v1",
-      "poster": "assets/videos/typography-v1/hero/chainmo-set-03-preview.webp?v=hero-layout-v1",
+      "src": "assets/videos/typography-v1/hero/chainmo-set-03-preview.mp4?v=fox-replacement-v1",
+      "poster": "assets/videos/typography-v1/hero/chainmo-set-03-preview.webp?v=fox-replacement-v1",
       "aspectRatio": "1536 / 864",
       "draft": true
     },
@@ -31,8 +31,8 @@ window.CHAINMO_DATA = {
       "id": "opening-set-04",
       "title": "Ours · Set 04",
       "prompt": "",
-      "src": "assets/videos/typography-v1/hero/chainmo-set-04-preview.mp4?v=hero-layout-v1",
-      "poster": "assets/videos/typography-v1/hero/chainmo-set-04-preview.webp?v=hero-layout-v1",
+      "src": "assets/videos/typography-v1/hero/chainmo-set-04-preview.mp4?v=mech09-replacement-v1",
+      "poster": "assets/videos/typography-v1/hero/chainmo-set-04-preview.webp?v=mech09-replacement-v1",
       "aspectRatio": "1536 / 864",
       "draft": true
     }
