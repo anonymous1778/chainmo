@@ -13,8 +13,8 @@ window.CHAINMO_DATA = {
       "id": "opening-set-02",
       "title": "Ours · Set 02",
       "prompt": "",
-      "src": "assets/videos/typography-v1/hero/chainmo-set-02-preview.mp4?v=hero-layout-v1",
-      "poster": "assets/videos/typography-v1/hero/chainmo-set-02-preview.webp?v=hero-layout-v1",
+      "src": "assets/videos/typography-v1/hero/chainmo-set-02-preview.mp4?v=crab-pincers-v1",
+      "poster": "assets/videos/typography-v1/hero/chainmo-set-02-preview.webp?v=crab-pincers-v1",
       "aspectRatio": "1536 / 864",
       "draft": true
     },
