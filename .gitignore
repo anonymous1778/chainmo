@@ -1,0 +1,24 @@
+# Temporary review pages and candidate media (not part of the public site)
+/hero-candidates.html
+/assets/videos/hero-candidates-v1/
+/assets/videos/hero-preview-v2/
+
+# Source models and local render/build artifacts
+*.blend
+*.blend1
+*.glb
+*.fbx
+*.obj
+*.mtl
+*.pyc
+__pycache__/
+/render/
+/renders/
+/frames/
+/final/
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*~
