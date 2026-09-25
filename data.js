@@ -22,8 +22,8 @@ window.CHAINMO_DATA = {
       "id": "opening-set-03",
       "title": "Ours · Set 03",
       "prompt": "",
-      "src": "assets/videos/typography-v1/hero/chainmo-set-03-preview.mp4?v=fox-replacement-v1",
-      "poster": "assets/videos/typography-v1/hero/chainmo-set-03-preview.webp?v=fox-replacement-v1",
+      "src": "assets/videos/typography-v1/hero/chainmo-set-03-preview.mp4?v=character24-cycle64-v1",
+      "poster": "assets/videos/typography-v1/hero/chainmo-set-03-preview.webp?v=character24-cycle64-v1",
       "aspectRatio": "1536 / 864",
       "draft": true
     },
