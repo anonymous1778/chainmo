@@ -3,81 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="author" content="Anonymous">
-  <meta name="description" content="ChainMo separates shared chain-segment motion modeling from target-rig-specific rotation realization across arbitrary skeleton topologies.">
-  <meta name="theme-color" content="#ffffff">
-  <meta property="og:title" content="ChainMo: Chain-Segment Motion Modeling across Arbitrary Skeleton Topologies">
-  <meta property="og:description" content="Motion generation across heterogeneous articulated characters using chain-segment tokens and a target-rig-conditioned rotation decoder.">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/videos/typography-v1/hero/chainmo-set-01-preview.webp">
-  <title>ChainMo: Chain-Segment Motion Modeling across Arbitrary Skeleton Topologies</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="vendor/morphany3d/fonts/regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="vendor/morphany3d/fonts/bold.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=typography-v1">
-  <script src="data.js?v=typography-v1" defer></script>
-  <script src="script.js?v=human-autoplay-v1" defer></script>
+  <meta name="referrer" content="no-referrer">
+  <title>ChainMo — Project page moved</title>
+  <link rel="canonical" href="https://research.davytao.me/chainmo/">
+  <script>
+    const target = new URL(document.querySelector('link[rel="canonical"]').href);
+    target.hash = location.hash === '#resources-title' ? '#resources' : location.hash;
+    location.replace(target.href);
+  </script>
+  <noscript>
+    <meta http-equiv="refresh" content="0; url=https://research.davytao.me/chainmo/">
+  </noscript>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <main id="main">
-    <header class="paper-header container" id="top">
-      <h1 id="title"><span class="project-name">ChainMo:</span> Chain-Segment Motion Modeling across Arbitrary Skeleton Topologies</h1>
-      <p class="authors">Anonymous authors</p>
-    </header>
-
-    <section class="case-showcase container" id="overview" aria-label="Generation examples" aria-roledescription="carousel" tabindex="0">
-      <p class="showcase-description"><span class="showcase-signature"><strong>ChainMo</strong></span> generates <strong>articulated motion across arbitrary skeleton topologies</strong> using shared chain-segment tokens and a target-rig-conditioned decoder that produces <strong>animation-ready local joint rotations</strong>.</p>
-      <div id="hero-mount"><div class="empty-state">Motion previews are being prepared.</div></div>
-    </section>
-
-    <section class="abstract-section paper-section" id="abstract" aria-labelledby="abstract-title">
-      <div class="container">
-        <h2 id="abstract-title">Abstract</h2>
-        <div class="abstract-copy"><p>Generating motion for articulated characters with diverse skeleton topologies remains challenging because existing motion representations are often tightly coupled to the skeletal structures on which they are defined. Position-based representations are relatively flexible across skeletons, but remain sensitive to rig discretization, as the same articulated chain may contain different numbers of joints across rigs. Moreover, converting generated joint trajectories into animation-ready local rotations requires inverse kinematics, introducing ambiguities in under-constrained degrees of freedom such as bone twist. Directly modeling local rotations avoids this post-processing ambiguity, but further entangles motion generation with rig-specific kinematics and local rotation conventions. We address these limitations with <strong>ChainMo</strong>, a unified framework that separates shared motion modeling from target-rig-specific rotation realization. ChainMo represents motion using a dedicated root token and a variable set of disjoint, non-branching kinematic chain-segment tokens, forming a shared motion abstraction that is robust to variations in within-chain joint resolution. A target-rig-conditioned decoder realizes the abstract motion as coherent local joint rotations without relying on external inverse kinematics. For motion generation, we further introduce a flow-matching model with global spatiotemporal attention over the variable set of chain-segment tokens, enabling shared generative modeling across heterogeneous articulated characters. Extensive experiments on characters with diverse and previously unseen skeletons demonstrate strong generalization across kinematic structures and rig resolutions, accurate reconstruction of local joint rotations, and effective generative modeling in the learned chain-segment latent space.</p></div>
-      </div>
-    </section>
-
-    <section class="paper-section container method-section" id="method" aria-labelledby="method-title">
-      <h2 id="method-title">Method Overview</h2>
-      <p class="section-intro">ChainMo separates shared motion modeling from target-rig-specific rotation realization.</p>
-      <figure class="method-figure">
-        <a class="method-image-link" href="assets/figures/method.webp" target="_blank" rel="noopener" aria-label="View the ChainMo pipeline at full resolution (opens in a new tab)"><img class="method-image" src="assets/figures/method.webp" width="2200" height="963" loading="lazy" decoding="async" alt="ChainMo encodes articulated motion into a root token and variable chain-segment tokens, models their dynamics with conditional spatiotemporal flow matching, and decodes local rotations conditioned on a target rig."></a>
-        <figcaption><p><strong>Pipeline overview.</strong> A dedicated root token and a variable set of disjoint, non-branching chain-segment tokens represent shared motion dynamics. Global spatiotemporal flow matching generates motion latents, and a target-rig-conditioned decoder realizes them as local joint rotations without external inverse kinematics.</p><a class="figure-full-size" href="assets/figures/method.webp" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3H3v4m10-4h4v4M3 13v4h4m10-4v4h-4M7 7l-4-4m10 4 4-4M7 13l-4 4m10-4 4 4"/></svg>Full resolution</a></figcaption>
-      </figure>
-    </section>
-
-    <section class="paper-section container results-section" id="comparisons" aria-labelledby="comparisons-title">
-      <h2 id="comparisons-title">Qualitative Comparisons</h2>
-      <p class="section-intro">Generated motions under the same text prompt. Each method is paired with surface normals and recent endpoint trajectories.</p>
-      <div id="comparison-mount"></div>
-    </section>
-
-    <section class="paper-section container results-section" id="applications" aria-labelledby="applications-title">
-      <h2 id="applications-title">Applications</h2>
-      <div id="video-section" class="comparison-section application-block">
-        <div class="comparison-heading"><h3><span class="comparison-title-text">Video-Conditioned Motion</span></h3></div>
-        <p class="comparison-description">Given a text prompt and an input video, ChainMo generates a motion sequence. Each example shows the input video, generated surface, and world-space normals with endpoint trajectories.</p>
-        <div id="video-mount"></div>
-      </div>
-      <div id="transfer-section" class="comparison-section application-block">
-        <div class="comparison-heading"><h3><span class="comparison-title-text">Cross-Skeleton Latent Transfer</span></h3></div>
-        <p class="comparison-description">Motion latents are transferred using manually specified semantic correspondences between chain segments and decoded on the target skeleton.</p>
-        <div id="transfer-mount"></div>
-      </div>
-      <div id="human-section" class="comparison-section application-block" hidden>
-        <div class="comparison-heading"><h3><span class="comparison-title-text">HumanML3D</span></h3></div>
-        <p class="comparison-description">Text-conditioned human motion generation on HumanML3D. Each sequence is shown from four viewpoints with its input prompt.</p>
-        <div id="human-mount" class="human-grid"></div>
-      </div>
-    </section>
-
-    <section class="paper-section container resources-section" id="resources" aria-labelledby="resources-title">
-      <h2 id="resources-title">Resources</h2>
-      <p>The paper and research code will be available here upon release.</p>
-    </section>
-  </main>
-  <footer class="site-footer"><div class="container footer-inner"><p>ChainMo · Anonymous authors</p><a class="footer-top" href="#top">Back to top<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 16V4m-5 5 5-5 5 5"/></svg></a></div></footer>
-  <noscript><p class="noscript-note">Enable JavaScript to browse the motion galleries. The abstract and method figures remain available above.</p></noscript>
+  <p>ChainMo has moved. <a href="https://research.davytao.me/chainmo/">Visit the official project page</a>.</p>
 </body>
 </html>
